@@ -1,59 +1,50 @@
-import math
+# Day 3: 30 Days of python programming
 
-# 1. Declare your age as an integer variable
 age = 18
+height = 169.5
+comp = (2 + 1j)
 
-# 2. Declare your height as a float variable
-height = 5.4
-
-# 3. Declare a variable that stores a complex number
-complex_num = 3 + 4j
-
-# 4. Calculate the area of a triangle from user input
+# Calculating area of triangle
 base = float(input("Enter base: "))
-tri_height = float(input("Enter height: "))
-area_triangle = 0.5 * base * tri_height
-print(f"The area of the triangle is {area_triangle:g}")
+height = float(input("Enter height: "))
+print("Area of the triangle is", 0.5 * base * height)
 
-# 5. Calculate the perimeter of a triangle from user input
-side_a = float(input("Enter side a: "))
-side_b = float(input("Enter side b: "))
-side_c = float(input("Enter side c: "))
-perimeter_triangle = side_a + side_b + side_c
-print(f"The perimeter of the triangle is {perimeter_triangle:g}")
+# Calculating perimeter of triangle
+a = float(input("Enter first side: "))
+b = float(input("Enter second side: "))
+c = float(input("Enter third side: "))
+print("Perimeter of triangle is", a + b + c)
 
-# 6. Calculate area and perimeter of a rectangle from user input
+# Calculating area and perimeter of rectangle
 length = float(input("Enter length: "))
 width = float(input("Enter width: "))
-area_rect = length * width
-perimeter_rect = 2 * (length + width)
-print(f"Rectangle area: {area_rect:g}, perimeter: {perimeter_rect:g}")
+print("Area of the rectangle is", length * width)
+print("Perimeter of the rectangle is", 2 * (length + width))
 
-# 7. Calculate area and circumference of a circle (pi = 3.14)
-pi = 3.14
+# Calculating area and circumference of circle
 radius = float(input("Enter radius: "))
-area_circle = pi * radius * radius
-circumference = 2 * pi * radius
-print(f"Circle area: {area_circle}, circumference: {circumference}")
+print("Area of the circle is", 3.14 * radius ** 2)
+print("Circumference of the circle is", 2 * 3.14 * radius)
 
-# 8. Slope, x-intercept, and y-intercept of y = 2x - 2
+# Calculate the slope, x-intercept and y-intercept
 # In y = mx + c: m = 2, c = -2
-slope_8 = 2
+slope1 = 2
 y_intercept = -2
-x_intercept = (0 - y_intercept) / slope_8  # Set y = 0 -> 0 = 2x - 2
-print(f"Task 8 -> Slope: {slope_8}, x-intercept: ({x_intercept:g}, 0), y-intercept: (0, {y_intercept})")
+x_intercept = (0 - y_intercept) / slope1
+print(f"Slope: {slope1}, x-intercept: ({x_intercept:g}, 0), y-intercept: (0, {y_intercept})")
 
-# 9. Slope and Euclidean distance between (2, 2) and (6, 10)
+# Calculate the slope between two points (2, 2) and (6, 10)
 x1, y1 = 2, 2
 x2, y2 = 6, 10
-slope_9 = (y2 - y1) / (x2 - x1)
-distance = math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
-print(f"Task 9 -> Slope: {slope_9:g}, Euclidean distance: {distance:.2f}")
+slope2 = (y2 - y1) / (x2 - x1)
+euclidean_dist = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** 0.5   
+print("Slope between points (2, 2) and (6, 10):", slope2)
+print("Euclidean distance between points (2, 2) and (6, 10):", euclidean_dist)
 
 # 10. Compare the slopes in tasks 8 and 9
-print("Are slopes equal?", slope_8 == slope_9)
-print("Slope 8 > Slope 9?", slope_8 > slope_9)
-print("Slope 8 < Slope 9?", slope_8 < slope_9)
+print("Are slopes equal?", slope1 == slope2)
+print("Is Slope 8 > Slope 9?", slope1 > slope2)
+print("Is Slope 8 < Slope 9?", slope1 < slope2)
 
 # 11. Calculate y = x^2 + 6x + 9 and find where y = 0
 for x in range(-6, 3):

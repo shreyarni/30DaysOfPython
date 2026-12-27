@@ -55,6 +55,8 @@ print('Area of circle:', area_of_circle)
 circum_of_circle = 2 * 3.14 * radius
 print('Circumference of circle:', circum_of_circle)
 
+print("\n")
+
 user_radius = float(input('Enter the radius of the circle: '))
 user_area = 3.14 * (user_radius ** 2)
 print('Area of circle with your radius:', user_area)
