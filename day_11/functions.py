@@ -1,9 +1,8 @@
 import math
 from collections import Counter
 
-# ==========================================
 # Exercises: Level 1
-# ==========================================
+
 
 # 1. add_two_numbers
 def add_two_numbers(a, b):
@@ -113,10 +112,8 @@ def sum_of_even(n):
             total += i
     return total
 
-
-# ==========================================
 # Exercises: Level 2
-# ==========================================
+
 
 # 1. evens_and_odds
 def evens_and_odds(n):
@@ -171,9 +168,8 @@ def calculate_std(values):
     return math.sqrt(calculate_variance(values))
 
 
-# ==========================================
 # Exercises: Level 3
-# ==========================================
+
 
 # 1. is_prime
 def is_prime(n):
@@ -190,7 +186,7 @@ def is_prime(n):
         i += 6
     return True
 
-# 2. are_all_items_unique
+
 def are_all_items_unique(items):
     return len(items) == len(set(items))
 
@@ -226,9 +222,8 @@ def most_populated_countries(countries_data, top_n=10):
     ]
 
 
-# ==========================================
 # Quick Smoke Tests
-# ==========================================
+
 if __name__ == "__main__":
     print(add_two_numbers(3, 7))
     print(round(area_of_circle(5), 2))
